@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"}],"uuid":"1a048b307b084a85ba58e069424b9b4a","collectionName":"Trans_Types","type":"collection"}
